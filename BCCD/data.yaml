@@ -1,0 +1,11 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Platelets', 'RBC', 'WBC']
+
+About:
+  workspace: kz
+  project: Blood_Cell_Detection (RBC, WBC, Platelets)
+  gmail: kamranzulfiqar101@gmail.com
